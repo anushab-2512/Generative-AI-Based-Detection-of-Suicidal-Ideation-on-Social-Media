@@ -1,0 +1,6 @@
+MODEL EVALUATION REPORT
+========================
+
+Total Test Samples : 1754
+Accuracy           : 0.9441
+F1 Score (Weighted): 0.9442
